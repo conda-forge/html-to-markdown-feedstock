@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "4.1.0"
+  version: "4.1.1"
   python_min: '3.10'
 
 package:
@@ -15,7 +15,7 @@ source:
   # `cargo metadata` fails before the maturin build can start. The GitHub
   # tag tarball ships the full workspace. Same class as SKILL.md G5.
   url: https://github.com/kreuzberg-dev/html-to-markdown/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 03f709987607bc5e9695f3151deca62d183e82fec89ecb489924fddd95c86632
+  sha256: 5d81533703ea4c0c51f403b6aa8d0757143760529b85fe2995ddd4795aaadd52
 
 build:
   number: 0
